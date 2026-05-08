@@ -1,0 +1,109 @@
+Vehicle Rental Management System
+Module: Object Oriented Programming (CCS1303)
+
+------------------------------------------------------------
+1. Project Description
+------------------------------------------------------------
+This project is a command-line based Vehicle Rental Management System developed using Java.
+The system demonstrates Object-Oriented Programming concepts including abstraction,
+inheritance, polymorphism, encapsulation, exception handling, and file handling.
+
+The application allows users to manage vehicles and perform rental operations using a
+menu-driven command-line interface.
+
+------------------------------------------------------------
+2. Features Implemented
+------------------------------------------------------------
+- Add a Vehicle (Car, Bike, Van)
+- View All Vehicles
+- Rent a Vehicle
+- Return a Vehicle
+- Search Vehicle by ID
+- View Total Rental Income
+- File Handling (Save and Load vehicle data automatically)
+
+------------------------------------------------------------
+3. Challenging Component Implemented
+------------------------------------------------------------
+File Handling
+
+- Vehicle data is saved to a text file (vehicles.txt).
+- Rental income is stored in a separate file (income.txt) if implemented.
+- Data is automatically loaded when the program starts.
+- This ensures data persistence across multiple runs of the program.
+
+------------------------------------------------------------
+4. Project Structure
+------------------------------------------------------------
+The project is organized into the following packages:
+
+app
+  - RentalApp.java (Main class)
+
+models
+  - Vehicle.java (Abstract class)
+  - Car.java
+  - Bike.java
+  - Van.java
+
+services
+  - VehicleService.java
+  - FileManager.java
+
+------------------------------------------------------------
+5. How to Compile (Command Line)
+------------------------------------------------------------
+Open Command Prompt / Terminal, go to the src folder and run:
+
+javac app/*.java models/*.java services/*.java
+
+------------------------------------------------------------
+6. How to Run (Command Line)
+------------------------------------------------------------
+After compilation, run:
+
+java app.RentalApp
+
+------------------------------------------------------------
+7. How to Run (IntelliJ IDEA)
+------------------------------------------------------------
+1. Open the project in IntelliJ IDEA.
+2. Navigate to: app -> RentalApp.java
+3. Right-click and select: Run 'RentalApp.main()'
+
+------------------------------------------------------------
+8. Assumptions Made
+------------------------------------------------------------
+- Vehicle ID must be unique.
+- Rental days must be greater than zero.
+- A vehicle cannot be rented if it is already rented.
+- A vehicle cannot be returned if it is not rented.
+- Base rate per day must be positive.
+- Additional attributes (seats, engine CC, cargo capacity) must be positive.
+- Data files are stored in the project directory.
+
+------------------------------------------------------------
+9. Sample Menu Usage
+------------------------------------------------------------
+Menu Options:
+1. Add Vehicle
+2. View Vehicles
+3. Rent Vehicle
+4. Return Vehicle
+5. Search Vehicle
+6. View Income
+7. Exit
+
+Example:
+- Select option 1 to add a vehicle.
+- Select option 3 to rent a vehicle by entering ID and rental days.
+- Select option 6 to view total income.
+- Select option 7 to exit the program.
+
+------------------------------------------------------------
+10. Notes
+------------------------------------------------------------
+- The program compiles and runs without errors.
+- Standard Java naming conventions are followed.
+- Proper indentation and comments are used.
+- No graphical user interface (GUI) is used, as required.
